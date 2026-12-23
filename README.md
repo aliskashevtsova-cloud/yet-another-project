@@ -36,3 +36,4 @@ blocks/            — стили по блокам (БЭМ Nested)
 - Добавить адаптивность: через `@media (max-width: 1100px)` перевести сетки `cards`, `digits` и `kaufman` в 2 и 1 колонку, чтобы страница не ломалась на планшетах и телефонах.
 - Заменить ссылки-заглушки `#` в блоках `resources` и `footer` на реальные адреса.
 - Подключить `loading="lazy"` для `iframe` с видео, чтобы страница быстрее загружалась.
+[Открыть проект](https://aliskashevtsova-cloud.github.io/yet-another-project/)
